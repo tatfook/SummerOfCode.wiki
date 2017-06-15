@@ -1,6 +1,7 @@
 ## Welcome to the SummerOfCode wiki!
 
 - [Summer Of Code 2017 课题选择](https://github.com/tatfook/SummerOfCode/projects/1)
+- [长期远程工作项目招标](https://github.com/LiXizhi/NPLRuntime/wiki/projects)
 - [[Project List|https://www.evernote.com/shard/s177/sh/18bf85f3-9ea9-4e49-b3b1-8d37c164e548/717ec4526b4a3dffeda87fb612ca2aed]]
 
 ## 报名指南
